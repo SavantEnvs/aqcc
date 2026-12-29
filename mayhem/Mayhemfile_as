@@ -1,0 +1,9 @@
+project: savantenvs/aqcc
+target: as
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/as/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/as @@ /dev/null
+    afl: true
+    timeout: 5
